@@ -1,80 +1,55 @@
-# Gestão de Resíduos
+# Registro de Consumo de Energia
 
-## Diagrama de Classes
+## Descrição
 
-O diagrama apresenta as classes principais do sistema e o relacionamento entre usuários e ocorrências.
+Sistema desenvolvido para o SESI com o objetivo de registrar equipamentos e locais, acompanhar o consumo de energia elétrica e identificar possíveis desperdícios energéticos.
 
-![Diagrama de Classes](docs/diagrama_classes.png)
+O sistema permite cadastrar usuários, realizar login, registrar consumos de energia, consultar informações, alterar e excluir registros, além de calcular a média de consumo em kWh.
 
-## Tecnologias
+## MER DER Conceitual
 
-- Node.js
-- Express
-- JavaScript
-- MySQL
-- mysql2
-- Insomnia
-- XAMPP
-- Visual Studio Code
+![Diagrama de Classes](./backend_energia/docs/der_energia.png)
 
-## Passo a passo para testar
+### Usuários
 
-1. Instalar o Node.js.
-2. Abrir o projeto no Visual Studio Code.
-3. Abrir o terminal na pasta do projeto.
-4. Instalar as dependências:
+**Listar usuários**
 
-   `npm install`
+![Listar usuários](./backend_energia/docs/listar_usuarios.png)
 
-5. Abrir o XAMPP e iniciar o MySQL.
-6. Acessar o phpMyAdmin.
-7. Executar o arquivo `db/script.sql` para criar o banco de dados e as tabelas.
-8. Iniciar o servidor:
+**Cadastrar usuário**
 
-   `npm start`
+![Cadastrar usuários](./backend_energia/docs/cadastrar_usuarios.png)
 
-9. Acessar o endereço:
+**Alterar usuário**
 
-   `http://localhost:3000`
+![Alterar usuários](./backend_energia/docs/alterar_usuarios.png)
 
-10. Abrir o Insomnia e realizar os testes das rotas da API.
+**Login**
 
+![Login](./backend_energia/docs/login.png)
 
+**Excluir usuário**
 
-## Prints dos testes
+![Excluir usuários](./backend_energia/docs/excluir_usuarios.png)
 
-### 1. Listagem de usuários
-![GET Usuários](docs/get-usuarios.png)
+### Consumo de Energia
 
-### 2. Busca de usuário por ID
-![GET Usuário por ID](docs/get-usuario-id.png)
+**Listar consumos**
 
-### 3. Cadastro de usuário
-![POST Usuários](docs/post-usuarios.png)
+![Listar consumos](./backend_energia/docs/listar_consumo.png)
 
-### 4. Atualização de usuário
-![PUT Usuários](docs/put-usuarios.png)
+**Cadastrar consumo**
 
-### 5. Exclusão de usuário
-![DELETE Usuários](docs/delete-usuarios.png)
+![Cadastrar consumos](./backend_energia/docs/cadastrar_consumo.png)
 
-### 6. Login
-![POST Login](docs/post-login.png)
+**Alterar consumo**
 
-### 7. Listagem de ocorrências
-![GET Ocorrências](docs/get-ocorrencias.png)
+![Alterar consumos](./backend_energia/docs/alterar_consumo.png)
 
-### 8. Busca de ocorrência por ID
-![GET Ocorrência por ID](docs/get-ocorrencia-id.png)
+**Excluir consumo**
 
-### 9. Cadastro de ocorrência
-![POST Ocorrências](docs/post-ocorrencias.png)
+![Excluir consumos](./backend_energia/docs/excluir_consumo.png)
 
-### 10. Atualização de ocorrência
-![PUT Ocorrências](docs/put-ocorrencias.png)
+### Resumo da Média de Consumo
 
-### 11. Exclusão de ocorrência
-![DELETE Ocorrências](docs/delete-ocorrencias.png)
-
-### 12. Resumo das ocorrências
-![GET Resumo](docs/get-resumo.png)
+![Resumo do consumo](./backend_energia/docs/resumo.png)
