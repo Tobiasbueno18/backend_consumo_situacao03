@@ -8,47 +8,47 @@ O sistema permite cadastrar usuários, realizar login, registrar consumos de ene
 
 ## MER DER Conceitual
 
-![Diagrama de Classes](./backend_energia/docs/der_energia.png)
+![Diagrama de Classes](./docs/der_energia.png)
 
 ### Usuários
 
 **Listar usuários**
 
-![Listar usuários](./backend_energia/docs/listar_usuarios.png)
+![Listar usuários](./docs/listar_usuarios.png)
 
 **Cadastrar usuário**
 
-![Cadastrar usuários](./backend_energia/docs/cadastrar_usuarios.png)
+![Cadastrar usuários](./docs/cadastrar_usuarios.png)
 
 **Alterar usuário**
 
-![Alterar usuários](./backend_energia/docs/alterar_usuarios.png)
+![Alterar usuários](./docs/alterar_usuarios.png)
 
 **Login**
 
-![Login](./backend_energia/docs/login.png)
+![Login](./docs/login.png)
 
 **Excluir usuário**
 
-![Excluir usuários](./backend_energia/docs/excluir_usuarios.png)
+![Excluir usuários](./docs/excluir_usuarios.png)
 
 ### Consumo de Energia
 
 **Listar consumos**
 
-![Listar consumos](./backend_energia/docs/listar_consumo.png)
+![Listar consumos](./docs/listar_consumo.png)
 
 **Cadastrar consumo**
 
-![Cadastrar consumos](./backend_energia/docs/cadastrar_consumo.png)
+![Cadastrar consumos](./docs/cadastrar_consumo.png)
 
 **Alterar consumo**
 
-![Alterar consumos](./backend_energia/docs/alterar_consumo.png)
+![Alterar consumos](./docs/alterar_consumo.png)
 
 **Excluir consumo**
 
-![Excluir consumos](./backend_energia/docs/excluir_consumo.png)
+![Excluir consumos](./docs/excluir_consumo.png)
 
 ### Resumo da Média de Consumo
 
